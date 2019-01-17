@@ -1,35 +1,35 @@
 ```c
-- VM_OC_POP,                     /**< pop from stack */
-- VM_OC_POP_BLOCK,               /**< pop block */
-- VM_OC_PUSH,                    /**< push one element  */
-- VM_OC_PUSH_TWO,                /**< push two elements onto the stack */
-- VM_OC_PUSH_THREE,              /**< push three elements onto the stack */
-- VM_OC_PUSH_UNDEFINED,          /**< push undefined value */
-- VM_OC_PUSH_TRUE,               /**< push true value */
-- VM_OC_PUSH_FALSE,              /**< push false value */
-- VM_OC_PUSH_NULL,               /**< push null value */
-- VM_OC_PUSH_THIS,               /**< push this */
-- VM_OC_PUSH_NUMBER_0,           /**< push number zero */
-- VM_OC_PUSH_NUMBER_POS_BYTE,    /**< push number between 1 and 256 */
-- VM_OC_PUSH_NUMBER_NEG_BYTE,    /**< push number between -1 and -256 */
-- VM_OC_PUSH_OBJECT,             /**< push object */
-- VM_OC_PUSH_NAMED_FUNC_EXPR,    /**< push named function expression */
-- VM_OC_SET_PROPERTY,            /**< set property */
-- VM_OC_SET_COMPUTED_PROPERTY,   /**< set computed property */
-- VM_OC_SET_GETTER,              /**< set getter */
-- VM_OC_SET_SETTER,              /**< set setter */
-- VM_OC_PUSH_UNDEFINED_BASE,     /**< push undefined base */
-- VM_OC_PUSH_ARRAY,              /**< push array */
-- VM_OC_PUSH_ELISON,             /**< push elison */
-- VM_OC_APPEND_ARRAY,            /**< append array */
-- VM_OC_IDENT_REFERENCE,         /**< ident reference */
-- VM_OC_PROP_REFERENCE,          /**< prop reference */
-- VM_OC_PROP_GET,                /**< prop get */
-- VM_OC_PROP_PRE_INCR,           /**< prefix increment of a property */
-- VM_OC_PROP_PRE_DECR,           /**< prop prefix decrement of a property */
-- VM_OC_PROP_POST_INCR,          /**< prop postfix increment of a property */
-- VM_OC_PROP_POST_DECR,          /**< prop postfix decrement of a property */
-- VM_OC_PRE_INCR,                /**< prefix increment  */
+00 VM_OC_POP,                     /**< pop from stack */
+01 VM_OC_POP_BLOCK,               /**< pop block */
+02 VM_OC_PUSH,                    /**< push one element  */
+03 VM_OC_PUSH_TWO,                /**< push two elements onto the stack */
+04 VM_OC_PUSH_THREE,              /**< push three elements onto the stack */
+05 VM_OC_PUSH_UNDEFINED,          /**< push undefined value */
+06 VM_OC_PUSH_TRUE,               /**< push true value */
+07 VM_OC_PUSH_FALSE,              /**< push false value */
+08 VM_OC_PUSH_NULL,               /**< push null value */
+09 VM_OC_PUSH_THIS,               /**< push this */
+10 VM_OC_PUSH_NUMBER_0,           /**< push number zero */
+11 VM_OC_PUSH_NUMBER_POS_BYTE,    /**< push number between 1 and 256 */
+12 VM_OC_PUSH_NUMBER_NEG_BYTE,    /**< push number between -1 and -256 */
+13 VM_OC_PUSH_OBJECT,             /**< push object */
+14 VM_OC_PUSH_NAMED_FUNC_EXPR,    /**< push named function expression */
+15 VM_OC_SET_PROPERTY,            /**< set property */
+16 VM_OC_SET_COMPUTED_PROPERTY,   /**< set computed property */
+17 VM_OC_SET_GETTER,              /**< set getter */
+18 VM_OC_SET_SETTER,              /**< set setter */
+19 VM_OC_PUSH_UNDEFINED_BASE,     /**< push undefined base */
+20 VM_OC_PUSH_ARRAY,              /**< push array */
+21 VM_OC_PUSH_ELISON,             /**< push elison */
+22 VM_OC_APPEND_ARRAY,            /**< append array */
+23 VM_OC_IDENT_REFERENCE,         /**< ident reference */
+24 VM_OC_PROP_REFERENCE,          /**< prop reference */
+25 VM_OC_PROP_GET,                /**< prop get */
+26 VM_OC_PROP_PRE_INCR,           /**< prefix increment of a property */
+27 VM_OC_PROP_PRE_DECR,           /**< prop prefix decrement of a property */
+28 VM_OC_PROP_POST_INCR,          /**< prop postfix increment of a property */
+29 VM_OC_PROP_POST_DECR,          /**< prop postfix decrement of a property */
+30 VM_OC_PRE_INCR,                /**< prefix increment  */
 - VM_OC_PRE_DECR,                /**< prefix decrement */
 - VM_OC_POST_INCR,               /**< postfix increment */
 - VM_OC_POST_DECR,               /**< postfix decrement */

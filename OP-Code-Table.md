@@ -30,30 +30,30 @@
 28 VM_OC_PROP_POST_INCR,          /**< prop postfix increment of a property */
 29 VM_OC_PROP_POST_DECR,          /**< prop postfix decrement of a property */
 30 VM_OC_PRE_INCR,                /**< prefix increment  */
-- VM_OC_PRE_DECR,                /**< prefix decrement */
-- VM_OC_POST_INCR,               /**< postfix increment */
-- VM_OC_POST_DECR,               /**< postfix decrement */
-- VM_OC_PROP_DELETE,             /**< delete property */
-- VM_OC_DELETE,                  /**< delete */
-- VM_OC_ASSIGN,                  /**< assign */
-- VM_OC_ASSIGN_PROP,             /**< assign property */
-- VM_OC_ASSIGN_PROP_THIS,        /**< assign prop this */
-- VM_OC_RET,                     /**< return */
-- VM_OC_THROW,                   /**< throw */
-- VM_OC_THROW_REFERENCE_ERROR,   /**< throw reference error */
-- VM_OC_EVAL,                    /**< eval */
-- VM_OC_CALL,                    /**< call */
-- VM_OC_NEW,                     /**< new */
-- VM_OC_JUMP,                    /**< jump */
-- VM_OC_BRANCH_IF_STRICT_EQUAL,  /**< branch if stric equal */
-- VM_OC_BRANCH_IF_TRUE,          /**< branch if true */
-- VM_OC_BRANCH_IF_FALSE,         /**< branch if false */
-- VM_OC_BRANCH_IF_LOGICAL_TRUE,  /**< branch if logical true */
-- VM_OC_BRANCH_IF_LOGICAL_FALSE, /**< branch if logical false */
-- VM_OC_PLUS,                    /**< unary plus */
-- VM_OC_MINUS,                   /**< unary minus */
-- VM_OC_NOT,                     /**< not */
-- VM_OC_BIT_NOT,                 /**< bitwise not */
+31 VM_OC_PRE_DECR,                /**< prefix decrement */
+32 VM_OC_POST_INCR,               /**< postfix increment */
+33 VM_OC_POST_DECR,               /**< postfix decrement */
+34 VM_OC_PROP_DELETE,             /**< delete property */
+35 VM_OC_DELETE,                  /**< delete */
+36 VM_OC_ASSIGN,                  /**< assign */
+37 VM_OC_ASSIGN_PROP,             /**< assign property */
+38 VM_OC_ASSIGN_PROP_THIS,        /**< assign prop this */
+39 VM_OC_RET,                     /**< return */
+40 VM_OC_THROW,                   /**< throw */
+41 VM_OC_THROW_REFERENCE_ERROR,   /**< throw reference error */
+42 VM_OC_EVAL,                    /**< eval */
+43 VM_OC_CALL,                    /**< call */
+44 VM_OC_NEW,                     /**< new */
+45 VM_OC_JUMP,                    /**< jump */
+46 VM_OC_BRANCH_IF_STRICT_EQUAL,  /**< branch if stric equal */
+47 VM_OC_BRANCH_IF_TRUE,          /**< branch if true */
+48 VM_OC_BRANCH_IF_FALSE,         /**< branch if false */
+49 VM_OC_BRANCH_IF_LOGICAL_TRUE,  /**< branch if logical true */
+50 VM_OC_BRANCH_IF_LOGICAL_FALSE, /**< branch if logical false */
+51 VM_OC_PLUS,                    /**< unary plus */
+52 VM_OC_MINUS,                   /**< unary minus */
+53 VM_OC_NOT,                     /**< not */
+54 VM_OC_BIT_NOT,                 /**< bitwise not */
 - VM_OC_VOID,                    /**< void */
 - VM_OC_TYPEOF_IDENT,            /**< typeof identifier */
 - VM_OC_TYPEOF,                  /**< typeof */
